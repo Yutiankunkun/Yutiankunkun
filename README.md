@@ -1,7 +1,7 @@
 ### Hi there 👋 I'm Tian
 Master's student in Tokyo, building software with data and AI.
 
-🔬 Studying attacks and defenses in federated learning for medical imaging AI<br/>
+🔬 Research: Attacks and defenses in federated learning for medical imaging AI<br/>
 🌐 Portfolio: [yutiankunkun.github.io/portfolio](https://yutiankunkun.github.io/portfolio/)
 
 
