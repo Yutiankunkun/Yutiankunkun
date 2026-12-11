@@ -1,10 +1,15 @@
-### Hi there 👋 I am Tian
-🎓 Information & Communication Eng. @ Institute of Science Tokyo (M.Eng., 2026–)<br/>
+### Hi there 👋 I'm Tian
+Software engineer and graduate researcher in Tokyo, building with data and AI.
+
 🔬 Researching attacks and defenses in federated learning for medical imaging AI<br/>
-📊 Econ @ Hitotsubashi University (M.A., 2024–2026)<br/>
-📄 [Decoding Motor Behavior Using Deep Learning and Reservoir Computing](https://arxiv.org/abs/2512.06725) (M.A. thesis) @ Hitotsubashi University<br/>
-⚡ Specialize in full-stack software development and data analytics<br/>
-🌐 Portfolio: [yutiankunkun.github.io/portfolio](https://yutiankunkun.github.io/portfolio/)<br/>
+📄 Paper: [Decoding Motor Behavior Using Deep Learning and Reservoir Computing](https://arxiv.org/abs/2512.06725) (M.A. thesis)<br/>
+🌐 Portfolio: [yutiankunkun.github.io/portfolio](https://yutiankunkun.github.io/portfolio/)
+
+
+### Education
+🎓 **Institute of Science Tokyo**: M.Eng., Information and Communication Engineering (2026–)<br/>
+🎓 **Hitotsubashi University**: M.A., Economics (2024–2026)<br/>
+🎓 **Shanghai Maritime University**: B.Mgt., International Accounting (2018–2022)
 
 
 ### Featured Projects
