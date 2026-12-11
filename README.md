@@ -16,7 +16,6 @@
 🇨🇳 Co-founder @ Student Startup (¥1.1M JPY funding)<br/>
 🥉 Bronze Award @ Innovation & Entrepreneurship Competitions<br/>
 📊 14th Place (311 teams) @ DTRA J-League Prediction 2024<br/>
-⚙️ Data Scientist Intern @ Fujitsu (Sep 2024)<br/>
 
 
 ### Languages & Tools
