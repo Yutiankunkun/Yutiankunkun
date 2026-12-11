@@ -1,20 +1,19 @@
 ### Hi there 👋 I'm Tian
-Software engineer and graduate researcher in Tokyo, building with data and AI.
+Master's student in Tokyo, building software with data and AI.
 
-🔬 Researching attacks and defenses in federated learning for medical imaging AI<br/>
-📄 Paper: [Decoding Motor Behavior Using Deep Learning and Reservoir Computing](https://arxiv.org/abs/2512.06725) (M.A. thesis)<br/>
+🔬 Studying attacks and defenses in federated learning for medical imaging AI<br/>
 🌐 Portfolio: [yutiankunkun.github.io/portfolio](https://yutiankunkun.github.io/portfolio/)
 
 
 ### Education
-🎓 **Institute of Science Tokyo**: M.Eng., Information and Communication Engineering (2026–)<br/>
-🎓 **Hitotsubashi University**: M.A., Economics (2024–2026)<br/>
-🎓 **Shanghai Maritime University**: B.Mgt., International Accounting (2018–2022)
+- **Institute of Science Tokyo** · M.Eng., Information and Communication Engineering · 2026–
+- **Hitotsubashi University** · M.A., Economics · 2024–2026
+- **Shanghai Maritime University** · B.Mgt., International Accounting · 2018–2022
 
 
 ### Featured Projects
 🤖 [AI Meeting Agent](https://github.com/Yutiankunkun/smart-repo-agent): an LLM agent that helps tutoring-school teachers look up student records and turn meeting notes into reports, all in plain language. FastAPI, React, Docker, AWS EC2.<br/>
-🧠 [EEG Motor Decoding](https://github.com/Yutiankunkun/Motion-Decoding-Using-Biosignals): classifies skateboard tricks from EEG signals with a reservoir-computing model. Code for my M.A. thesis. Python, PyTorch.<br/>
+🧠 [EEG Motor Decoding](https://github.com/Yutiankunkun/Motion-Decoding-Using-Biosignals): classifies skateboard tricks from EEG signals with a reservoir-computing model. Code for my M.A. thesis ([arXiv](https://arxiv.org/abs/2512.06725)). Python, PyTorch.<br/>
 
 
 ### Leadership and Achievements
