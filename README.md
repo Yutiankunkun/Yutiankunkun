@@ -1,16 +1,22 @@
 ### Hi there 👋 I am Tian
-📊 Econ @ Hitotsubashi University (M.A., 2024–2026)<br/>
-📄 [Decoding Motor Behavior with Deep Learning & Reservoir Computing](https://arxiv.org/pdf/2512.06725) (M.A thesis) @ Hitotsubashi University<br/>
 🎓 Information & Communication Eng. @ Institute of Science Tokyo (M.Eng., 2026–)<br/>
-🔬 Researching AI for medical image analysis and computer-aided diagnosis<br/>
+🔬 Researching attacks and defenses in federated learning for medical imaging AI<br/>
+📊 Econ @ Hitotsubashi University (M.A., 2024–2026)<br/>
+📄 [Decoding Motor Behavior Using Deep Learning and Reservoir Computing](https://arxiv.org/abs/2512.06725) (M.A. thesis) @ Hitotsubashi University<br/>
 ⚡ Specialize in full-stack software development and data analytics<br/>
+🌐 Portfolio: [yutiankunkun.github.io/portfolio](https://yutiankunkun.github.io/portfolio/)<br/>
+
+
+### Featured Projects
+🤖 [AI Meeting Agent](https://github.com/Yutiankunkun/smart-repo-agent): an LLM agent that helps tutoring-school teachers look up student records and turn meeting notes into reports, all in plain language. FastAPI, React, Docker, AWS EC2.<br/>
+🧠 [EEG Motor Decoding](https://github.com/Yutiankunkun/Motion-Decoding-Using-Biosignals): classifies skateboard tricks from EEG signals with a reservoir-computing model. Code for my M.A. thesis. Python, PyTorch.<br/>
 
 
 ### Leadership and Achievements
 🇨🇳 Co-founder @ Student Startup (¥1.1M JPY funding)<br/>
 🥉 Bronze Award @ Innovation & Entrepreneurship Competitions<br/>
 📊 14th Place (311 teams) @ DTRA J-League Prediction 2024<br/>
-⚙️ Data Scientist Workshop @ Fujitsu Seasonal Internship (Summer 2024) <br/>
+⚙️ Data Scientist Intern @ Fujitsu (Sep 2024)<br/>
 
 
 ### Languages & Tools
@@ -25,6 +31,7 @@
 <img src="https://img.shields.io/badge/-FastAPI-009688?style=flat&logo=fastapi&logoColor=white">
 <img src="https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black">
 <img src="https://img.shields.io/badge/-Vue-4FC08D?style=flat&logo=vuedotjs&logoColor=white">
+<img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white">
 
 <img src="https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white">
 <img src="https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black">
